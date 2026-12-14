@@ -21,7 +21,7 @@ jobs:
             go: "1.23.x"
           - os: ubuntu-24.04
             go: stable
-          - os: macos-14
+          - os: macos-latest
             go: stable
           - os: windows-2022
             go: stable
